@@ -14,7 +14,8 @@ The interface is available in English and Turkish. It follows the language of Wi
 - **Top bar:** Music, notifications, volume, battery and quick settings sit at the top of the screen. Drag the icons to rearrange them.
 - **Start menu:** Finds apps and files, and solves the sums you type.
 - **Notifications:** New messages slide down from the top. Click one to open its app.
-- **Music:** Shows the cover and a waveform progress bar. You can seek and change the volume right there.
+- **Music:** Shows the cover and a waveform progress bar. You can seek and change the volume right there. If a video is open in your browser at the same time, it gets its own controls.
+- **Clock:** A large clock with the date and a calendar.
 - **Task manager:** Shows how much memory each app uses and closes the ones you don't want.
 - **Screen time:** Shows how long you spent in each app by day, week, month and year.
 - **Clipboard history:** Lists the text you copied recently and pastes the one you click.
@@ -45,6 +46,8 @@ Dot, Liquid, String and Glow move with the sound of your music. You can turn thi
 | <img src="images/panel-music.webp" alt="Music panel" width="420"> | <img src="images/panel-notifications.webp" alt="Notifications panel" width="420"> |
 | **Task manager** | **Screen time** |
 | <img src="images/panel-task-manager.webp" alt="Task manager" width="420"> | <img src="images/panel-screen-time.webp" alt="Screen time" width="420"> |
+| **Clock and calendar** | **Internet** |
+| <img src="images/panel-clock.webp" alt="Clock and calendar" width="420"> | <img src="images/panel-internet.webp" alt="Wi-Fi networks" width="420"> |
 
 These pictures were drawn by the dock's own drawing code, using sample apps and sample data.
 
