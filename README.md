@@ -1,107 +1,107 @@
 # Sade Dock
 
-Windows 11 için hafif bir dock ve üst menü. Rust ile yazıldı, tek bir dosyadan oluşur ve yaklaşık 50 MB bellek kullanır.
+A lightweight dock and top bar for Windows 11. It is written in Rust, comes as a single file and uses about 50 MB of memory.
 
-**[Sade Dock'u indir](https://github.com/SrknArda1/sade-dock/raw/main/yayin/sade-dock.exe)** (yaklaşık 2,5 MB, kurulum gerektirmez)
+**[Download Sade Dock](https://github.com/SrknArda1/sade-dock/raw/main/yayin/sade-dock.exe)** (about 2.5 MB, no installer)
 
-![Sade Dock'un Nokta görünüşü: üstte menü ve gelen bir bildirim, altta dock](gorseller/kapak.webp)
+![Sade Dock with the Dot look: the top bar and an incoming notification above, the dock below](images/cover.webp)
 
-*Sade Dock is a lightweight dock and top bar for Windows 11, written in Rust. The interface is in Turkish only for now.*
+The interface is only in Turkish for now. "Sade" is Turkish for "plain".
 
-## Neler yapıyor
+## What it does
 
-- **Dock:** Uygulamalarını sabitler, sürükleyerek sıralarsın. Üstüne gelince açık pencerelerin önizlemesi çıkar, okunmamış bildirimler ikonun köşesinde sayıyla görünür.
-- **Üst menü:** Müzik, bildirimler, ses, pil ve hızlı ayarlar ekranın üstünde durur. Simgelerin yerini sürükleyerek değiştirirsin.
-- **Başlat menüsü:** Uygulama ve dosya arar, yazdığın işlemi hesaplar.
-- **Bildirimler:** Gelen mesajlar üstten iner, tıklayınca uygulaması açılır.
-- **Müzik:** Kapağı ve dalgalı ilerleme çubuğunu gösterir, şarkıyı buradan sarar ve sesini ayarlarsın.
-- **Görev yöneticisi:** Hangi uygulamanın ne kadar bellek kullandığını gösterir ve istemediğini kapatır.
-- **Kullanım süresi:** Hangi uygulamada ne kadar vakit geçirdiğini gün, hafta, ay ve yıl olarak gösterir.
-- **Son kopyalananlar:** Kopyaladığın yazıları listeler, tıkladığını yapıştırır.
-- **Oyun sırasında çekilir:** Tam ekran oyunda dock, üst menü ve kısayollar kendiliğinden kapanır.
+- **Dock:** Pin your apps and drag them into the order you want. Hovering shows previews of open windows, and unread notifications appear as a number on the icon.
+- **Top bar:** Music, notifications, volume, battery and quick settings sit at the top of the screen. Drag the icons to rearrange them.
+- **Start menu:** Finds apps and files, and solves the sums you type.
+- **Notifications:** New messages slide down from the top. Click one to open its app.
+- **Music:** Shows the cover and a waveform progress bar. You can seek and change the volume right there.
+- **Task manager:** Shows how much memory each app uses and closes the ones you don't want.
+- **Screen time:** Shows how long you spent in each app by day, week, month and year.
+- **Clipboard history:** Lists the text you copied recently and pastes the one you click.
+- **Gets out of the way in games:** The dock, the top bar and the shortcuts switch off in full-screen games.
 
-## Görünüşler
+## Looks
 
-Sekiz hazır görünüş var. Ayarlar'daki **Görünüm** sayfasından tek tıkla değiştirirsin. Yalnızca seçtiğin görünüş bellekte durur.
+There are eight built-in looks. Switch between them with one click on the **Appearance** page in Settings. Only the look you pick is kept in memory.
 
-| Klasik | Nokta |
+| Classic | Dot |
 | :---: | :---: |
-| <img src="gorseller/gorunus-klasik.webp" alt="Klasik" width="420"> | <img src="gorseller/gorunus-nokta.webp" alt="Nokta" width="420"> |
-| **Sıvı** | **Cam ada** |
-| <img src="gorseller/gorunus-sivi.webp" alt="Sıvı" width="420"> | <img src="gorseller/gorunus-cam-ada.webp" alt="Cam ada" width="420"> |
-| **Çekmece** | **Tel** |
-| <img src="gorseller/gorunus-cekmece.webp" alt="Çekmece" width="420"> | <img src="gorseller/gorunus-tel.webp" alt="Tel" width="420"> |
-| **Tabela** | **Işık** |
-| <img src="gorseller/gorunus-tabela.webp" alt="Tabela" width="420"> | <img src="gorseller/gorunus-isik.webp" alt="Işık" width="420"> |
+| <img src="images/look-classic.webp" alt="Classic look" width="420"> | <img src="images/look-dot.webp" alt="Dot look" width="420"> |
+| **Liquid** | **Glass** |
+| <img src="images/look-liquid.webp" alt="Liquid look" width="420"> | <img src="images/look-glass.webp" alt="Glass look" width="420"> |
+| **Drawer** | **String** |
+| <img src="images/look-drawer.webp" alt="Drawer look" width="420"> | <img src="images/look-string.webp" alt="String look" width="420"> |
+| **Flipboard** | **Glow** |
+| <img src="images/look-flipboard.webp" alt="Flipboard look" width="420"> | <img src="images/look-glow.webp" alt="Glow look" width="420"> |
 
-Nokta, Sıvı, Tel ve Işık müzik çalarken şarkının sesine göre hareket eder. İstemezsen "Müzikle oynasın" ayarını kapatırsın. Renkleri, boyutları, köşeleri ve yazı tipini de ayrıca değiştirebilirsin.
+Dot, Liquid, String and Glow move with the sound of your music. You can turn this off in Settings. Colors, sizes, corners and the font can be changed separately.
 
-## Paneller
+## Panels
 
-| Başlat ve arama | Hızlı ayarlar |
+| Start and search | Quick settings |
 | :---: | :---: |
-| <img src="gorseller/panel-baslat.webp" alt="Başlat menüsü" width="420"> | <img src="gorseller/panel-hizli-ayarlar.webp" alt="Hızlı ayarlar" width="420"> |
-| **Müzik** | **Bildirimler** |
-| <img src="gorseller/panel-muzik.webp" alt="Müzik paneli" width="420"> | <img src="gorseller/panel-bildirimler.webp" alt="Bildirim paneli" width="420"> |
-| **Görev yöneticisi** | **Kullanım süresi** |
-| <img src="gorseller/panel-gorev-yoneticisi.webp" alt="Görev yöneticisi" width="420"> | <img src="gorseller/panel-kullanim-suresi.webp" alt="Kullanım süresi" width="420"> |
+| <img src="images/panel-start.webp" alt="Start menu" width="420"> | <img src="images/panel-quick-settings.webp" alt="Quick settings" width="420"> |
+| **Music** | **Notifications** |
+| <img src="images/panel-music.webp" alt="Music panel" width="420"> | <img src="images/panel-notifications.webp" alt="Notifications panel" width="420"> |
+| **Task manager** | **Screen time** |
+| <img src="images/panel-task-manager.webp" alt="Task manager" width="420"> | <img src="images/panel-screen-time.webp" alt="Screen time" width="420"> |
 
-Görseller dock'un kendi çizim koduyla, örnek uygulamalar ve örnek verilerle hazırlandı.
+These pictures were drawn by the dock's own drawing code, using sample apps and sample data.
 
-## Kurulum
+## Installation
 
-1. [sade-dock.exe](https://github.com/SrknArda1/sade-dock/raw/main/yayin/sade-dock.exe) dosyasını indir ve kalıcı bir klasöre koy. Örneğin `C:\Programlar\SadeDock`.
-2. Dosyaya çift tıkla. Dock hemen açılır.
-3. Her açılışta gelsin istiyorsan dock'un boş bir yerine sağ tıkla ve **Windows ile başlat**'ı seç.
+1. Download [sade-dock.exe](https://github.com/SrknArda1/sade-dock/raw/main/yayin/sade-dock.exe) and put it in a permanent folder, for example `C:\Apps\SadeDock`.
+2. Double-click the file. The dock opens right away.
+3. To start it with Windows, right-click an empty part of the dock and choose **Windows ile başlat** (Start with Windows).
 
-Windows 11 (64 bit) gerekir. Windows 10'da denenmedi. Birden fazla ekranın varsa dock ana ekranda durur.
+You need Windows 11 (64-bit). It has not been tested on Windows 10. If you have more than one screen, the dock stays on the main one.
 
-### Windows uyarı verirse
+### If Windows shows a warning
 
-Program dijital olarak imzalı değil, bu yüzden Windows "Bilgisayarınızı korudu" uyarısını gösterebilir. **Ek bilgi** ve ardından **Yine de çalıştır** ile açılır. Akıllı Uygulama Denetimi açık olan bilgisayarlarda ise imzasız programlar hiç açılmayabilir.
+The program is not digitally signed, so Windows may show "Windows protected your PC". Click **More info** and then **Run anyway** to open it. On computers with Smart App Control turned on, unsigned programs may not open at all.
 
-İndirdiğin dosyanın buradakiyle aynı olduğunu PowerShell ile kontrol edebilirsin. Çıkan değer, [surum.txt](yayin/surum.txt) dosyasındaki `sha256` satırıyla aynı olmalı:
+You can check in PowerShell that your download matches the file published here. The result should be the same as the `sha256` line in [surum.txt](yayin/surum.txt):
 
 ```powershell
 Get-FileHash .\sade-dock.exe
 ```
 
-### Güncelleme
+### Updates
 
-Yeni sürüm çıkınca dock'ta bir indirme simgesi belirir. Tıklayınca yeni sürüm iner, özeti `surum.txt` ile karşılaştırılır ve kurulur. Ayarların olduğu gibi kalır.
+When a new version is out, a download icon appears in the dock. Click it and the new version is downloaded, checked against `surum.txt` and installed. Your settings stay as they are.
 
-## Kısayollar
+## Shortcuts
 
-| Tuşlar | Ne açar |
+| Keys | Opens |
 | --- | --- |
-| <kbd>Alt</kbd> + <kbd>Boşluk</kbd> | Uygulama ve dosya arama |
-| <kbd>Win</kbd> + <kbd>Alt</kbd> + <kbd>A</kbd> | Hızlı ayarlar |
-| <kbd>Win</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd> | Ses paneli |
-| <kbd>Win</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd> | Bildirimler |
-| <kbd>Win</kbd> + <kbd>Alt</kbd> + <kbd>V</kbd> | Son kopyalananlar |
-| <kbd>Alt</kbd> + <kbd>1</kbd> … <kbd>9</kbd> | Dock'taki uygulamalar (başta kapalıdır) |
+| <kbd>Alt</kbd> + <kbd>Space</kbd> | App and file search |
+| <kbd>Win</kbd> + <kbd>Alt</kbd> + <kbd>A</kbd> | Quick settings |
+| <kbd>Win</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd> | Sound panel |
+| <kbd>Win</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd> | Notifications |
+| <kbd>Win</kbd> + <kbd>Alt</kbd> + <kbd>V</kbd> | Clipboard history |
+| <kbd>Alt</kbd> + <kbd>1</kbd> … <kbd>9</kbd> | Apps in the dock (off by default) |
 
-Hepsini Ayarlar'daki **Kısayollar** sayfasından açıp kapatabilirsin.
+All of them can be turned on or off on the **Shortcuts** page in Settings.
 
-## Gizlilik
+## Privacy
 
-Sade Dock hesap istemez, reklam göstermez ve kullanım bilgisi toplamaz.
+Sade Dock has no accounts and no ads, and it does not collect usage data.
 
-- **Kopyaladıkların** yalnızca bellekte durur. Diske yazılmaz, dock kapanınca silinir.
-- **Kullanım süresi** yalnızca senin bilgisayarında tutulur. Pencere başlıkları ve girdiğin siteler kaydedilmez. Kayıtları panelden silebilir ya da sayacı kapatabilirsin.
-- **İnternete** üç durumda kendisi bağlanır:
-  - Açılışta ve altı saatte bir bu depoya bakıp yeni sürüm var mı diye sorar. Ayarlar'dan kapatabilirsin.
-  - Sen istediğinde yeni sürümü indirir.
-  - Yapay zekâ siteleri sayfasının simgelerini bir kez Google'dan, orada yoksa sitenin kendisinden indirir. Google'a yalnızca bu sitelerin adı gider.
+- **What you copy** is kept in memory only. It is never written to disk and is gone when the dock closes.
+- **Screen time** is stored only on your computer. Window titles and the sites you visit are not recorded. You can delete the records from the panel or turn the counter off.
+- **The internet** is used in three cases:
+  - It looks at this repository at startup and every six hours to see if there is a new version. You can turn this off in Settings.
+  - It downloads the new version when you ask for it.
+  - It downloads the icons on the AI sites page once, from Google or, if they are missing there, from the site itself. Google only receives the names of those sites.
 
-Kaynak kodu şu an bu depoda yok, burada yalnızca programın kendisi yayımlanıyor.
+The source code is not in this repository at the moment. Only the program itself is published here.
 
-## Kaldırma
+## Uninstalling
 
-1. Dock'a sağ tıkla, **Windows ile başlat** işaretliyse kaldır.
-2. Aynı menüden **Sade Dock'u kapat**'ı seç. Windows'un görev çubuğu geri gelir.
-3. `sade-dock.exe` dosyasını ve `%APPDATA%\SadeDock` klasörünü sil.
+1. Right-click the dock and turn off **Windows ile başlat** (Start with Windows) if it is checked.
+2. Choose **Sade Dock'u kapat** (Close Sade Dock) from the same menu. The Windows taskbar comes back.
+3. Delete `sade-dock.exe` and the `%APPDATA%\SadeDock` folder.
 
-## Sorun mu var?
+## Something wrong?
 
-[Yeni bir kayıt aç](https://github.com/SrknArda1/sade-dock/issues/new) ve ne yaparken olduğunu yaz. Windows sürümünü ve mümkünse bir ekran görüntüsünü de ekle.
+[Open an issue](https://github.com/SrknArda1/sade-dock/issues/new) and describe what you were doing when it happened. Please include your Windows version and, if you can, a screenshot.
