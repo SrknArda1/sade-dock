@@ -1,3 +1,3 @@
-surum = 0.27.0
-sha256 = dd6f0f36c4ba7d0ce2fbaaf0bcf2a0eeca2cd65a6fd71c66b98bc646829e7e5e
-boyut = 2726400
+surum = 0.28.0
+sha256 = f61f19c074b9f6fdbaaeea7761a88b65bf68a9f2728d8d2d08ff74b9807a156b
+boyut = 2818560
