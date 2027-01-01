@@ -6,7 +6,7 @@ A lightweight dock and top bar for Windows 11. It is written in Rust, comes as a
 
 ![Sade Dock with the Dot look: the top bar and an incoming notification above, the dock below](images/cover.webp)
 
-The interface is only in Turkish for now. "Sade" is Turkish for "plain".
+The interface is available in English and Turkish. It follows the language of Windows, and you can change it on the **Behavior** page in Settings. "Sade" is Turkish for "plain".
 
 ## What it does
 
@@ -52,7 +52,7 @@ These pictures were drawn by the dock's own drawing code, using sample apps and 
 
 1. Download [sade-dock.exe](https://github.com/SrknArda1/sade-dock/raw/main/yayin/sade-dock.exe) and put it in a permanent folder, for example `C:\Apps\SadeDock`.
 2. Double-click the file. The dock opens right away.
-3. To start it with Windows, right-click an empty part of the dock and choose **Windows ile başlat** (Start with Windows).
+3. To start it with Windows, right-click an empty part of the dock and choose **Start with Windows**.
 
 You need Windows 11 (64-bit). It has not been tested on Windows 10. If you have more than one screen, the dock stays on the main one.
 
@@ -98,8 +98,8 @@ The source code is not in this repository at the moment. Only the program itself
 
 ## Uninstalling
 
-1. Right-click the dock and turn off **Windows ile başlat** (Start with Windows) if it is checked.
-2. Choose **Sade Dock'u kapat** (Close Sade Dock) from the same menu. The Windows taskbar comes back.
+1. Right-click the dock and turn off **Start with Windows** if it is checked.
+2. Choose **Close Sade Dock** from the same menu. The Windows taskbar comes back.
 3. Delete `sade-dock.exe` and the `%APPDATA%\SadeDock` folder.
 
 ## Something wrong?
