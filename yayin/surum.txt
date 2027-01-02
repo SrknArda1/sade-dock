@@ -1,6 +1,7 @@
-surum = 0.35.0
-sha256 = 49ad2345462dcdb77e2ba4c601d33009dadbef78d19d39394bbc5aff84963a2f
-boyut = 3367936
+surum = 0.35.1
+sha256 = 7ccee89c3f884edaf08e4ab457632a896e1be0bc113629eadfaefcbfa7988770
+boyut = 3394560
+yeni = 0.35.1|Duvar kâğıdı panelindeki işaret hep ekrandakini gösterir, Wallpaper Engine'den değiştirsen de|The check mark in the wallpaper panel follows what is on screen, even if you change it in Wallpaper Engine
 yeni = 0.35.0|Duvar kâğıdı panelinde ses ve hız ayarı. Ayarladığın ses sonra seçtiklerinde de kalır|Volume and speed sliders in the wallpaper panel. The volume you set carries over to the next ones you pick
 yeni = 0.35.0|Fareyle kayan duvar kâğıtlarında kaymayı açıp kapatan düğme|A button that turns mouse movement on or off for wallpapers that have it
 yeni = 0.35.0|Wallpaper Engine'de yeni indirdiğin ya da seçtiğin, panel açıkken de hemen görünür|Wallpapers you download or pick in Wallpaper Engine show up while the panel is open
@@ -21,5 +22,3 @@ yeni = 0.32.0|Dock öteki ekranlarda da durabilir: Ayarlar'da Dock sayfasından 
 yeni = 0.31.0|Duvar kâğıdı paneli: Wallpaper Engine'dekiler ve kendi resimlerin üst menüde, tıklayınca değişir|Wallpaper panel in the top bar: your Wallpaper Engine collection and your own pictures, one click to apply
 yeni = 0.31.0|Görev yöneticisinde Windows'un parçalarının da simgesi var|Windows components have icons in the task manager too
 yeni = 0.30.1|Gökkuşağı açıkken üst menünün işareti yanıp sönmez|The top bar mark no longer blinks while rainbow is on
-yeni = 0.30.0|Yeni tasarım: Frutiger Aero. Parlak cam, yükselen kabarcıklar, yeşil tepeler|New design: Frutiger Aero. Glossy glass, rising bubbles and green hills
-yeni = 0.30.0|Kronometre ve zamanlayıcı: üst menüde, istersen dock'ta saatin yanında|Stopwatch and timer in the top bar, or next to the clock in the dock
