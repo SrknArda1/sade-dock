@@ -1,6 +1,8 @@
-surum = 0.30.1
-sha256 = 6f8265ca126c0de7e4a466258a2ea00a5836992aca12b2bb67daa062643590e0
-boyut = 3051520
+surum = 0.31.0
+sha256 = 48c1f3fee0532f011cedbbb2cc8a2cc957a8a57b4ba33e72f76a445ca0363213
+boyut = 3151872
+yeni = 0.31.0|Duvar kâğıdı paneli: Wallpaper Engine'dekiler ve kendi resimlerin üst menüde, tıklayınca değişir|Wallpaper panel in the top bar: your Wallpaper Engine collection and your own pictures, one click to apply
+yeni = 0.31.0|Görev yöneticisinde Windows'un parçalarının da simgesi var|Windows components have icons in the task manager too
 yeni = 0.30.1|Gökkuşağı açıkken üst menünün işareti yanıp sönmez|The top bar mark no longer blinks while rainbow is on
 yeni = 0.30.0|Yeni tasarım: Frutiger Aero. Parlak cam, yükselen kabarcıklar, yeşil tepeler|New design: Frutiger Aero. Glossy glass, rising bubbles and green hills
 yeni = 0.30.0|Kronometre ve zamanlayıcı: üst menüde, istersen dock'ta saatin yanında|Stopwatch and timer in the top bar, or next to the clock in the dock
@@ -23,4 +25,3 @@ yeni = 0.25.0|Nokta tasarımında noktaların rengi seçilir|Pick the color of t
 yeni = 0.25.0|Pil ve ses gibi değerler fareyle üstüne gelince hep yazar|Battery, volume and similar values always show on hover
 yeni = 0.24.0|Windows 10'da da çalışır|Works on Windows 10 too
 yeni = 0.23.0|Dock'taki parçalar da sürüklenerek sıralanır|Drag the items in the dock to reorder them
-yeni = 0.23.0|Yazı rengi ve üst menünün rengi ayrı seçilir|Separate colors for text and the top bar
