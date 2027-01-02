@@ -1,6 +1,7 @@
-surum = 0.36.0
-sha256 = 470958207e936e7e31d07ba0e5ff478658fab494165b77f1e6c08bcc3b9507ac
-boyut = 3401728
+surum = 0.36.1
+sha256 = ee47dd23d01a6efaddf9e6188083bb3137553f5e04a8d744aac968c3354021e7
+boyut = 3404288
+yeni = 0.36.1|Parlaklık ve ses sürgüleri takılmadan kayar|The brightness and volume sliders move without stuttering
 yeni = 0.36.0|Win + Alt + Y Sade Dock'u baştan başlatır, donsa ya da çökse de. Ayarlar'da Kısayollar sayfasından kapanır|Win + Alt + Y restarts Sade Dock, even if it froze or crashed. You can turn this off on the Shortcuts page in Settings
 yeni = 0.36.0|Oyundayken Başlat'ı açıp dock'ta oyunun ikonuna tıklayınca oyun küçülür|While in a game, open Start and click the game's icon in the dock to minimize it
 yeni = 0.35.1|Duvar kâğıdı panelindeki işaret hep ekrandakini gösterir, Wallpaper Engine'den değiştirsen de|The check mark in the wallpaper panel follows what is on screen, even if you change it in Wallpaper Engine
