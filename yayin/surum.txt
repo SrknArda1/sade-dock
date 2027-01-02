@@ -1,6 +1,7 @@
-surum = 0.36.1
-sha256 = ee47dd23d01a6efaddf9e6188083bb3137553f5e04a8d744aac968c3354021e7
-boyut = 3404288
+surum = 0.36.2
+sha256 = 31b94861038b8975103468fd2d12c1c8e53c2402082a4c63ca2809edb3c95d9a
+boyut = 3415552
+yeni = 0.36.2|Ayarlar penceresi takılmadan kayar, bırakınca olduğu yerde durur|The Settings window scrolls smoothly and stops where you let go
 yeni = 0.36.1|Parlaklık ve ses sürgüleri takılmadan kayar|The brightness and volume sliders move without stuttering
 yeni = 0.36.0|Win + Alt + Y Sade Dock'u baştan başlatır, donsa ya da çökse de. Ayarlar'da Kısayollar sayfasından kapanır|Win + Alt + Y restarts Sade Dock, even if it froze or crashed. You can turn this off on the Shortcuts page in Settings
 yeni = 0.36.0|Oyundayken Başlat'ı açıp dock'ta oyunun ikonuna tıklayınca oyun küçülür|While in a game, open Start and click the game's icon in the dock to minimize it
@@ -21,4 +22,3 @@ yeni = 0.33.0|Arka plan cam olsa da Nokta ve Aero kendi açılış ve kapanış�
 yeni = 0.33.0|Panelden seçilen hareketli duvar kâğıdı donuk kalmaz, hemen oynar|Animated wallpapers picked from the panel start moving right away instead of staying frozen
 yeni = 0.33.0|Kapanan panelin arkasına hemen tıklanabilir|You can click what is behind a panel while it closes
 yeni = 0.32.0|Windows tuşu Sade Dock'un Başlat'ını açar. Ayarlar'da Kısayollar sayfasından kapanır|The Windows key opens the Sade Dock Start menu. You can turn this off on the Shortcuts page in Settings
-yeni = 0.32.0|Dock öteki ekranlarda da durabilir: Ayarlar'da Dock sayfasından açılır|The dock can also sit on your other monitors. Turn it on from the Dock page in Settings
